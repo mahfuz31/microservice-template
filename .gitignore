@@ -1,0 +1,22 @@
+# OS file
+
+.DS_Store
+Thumbs.db
+
+#Node.js
+node_modules/
+npm-debub.log
+yarm-error.log
+
+#Python
+__pycache--/
+*.pyc
+.venv/
+env/
+
+#IDE
+.vscode
+.idea/
+
+#Logs
+*.log
